@@ -1,8 +1,8 @@
-# batch-message-replies
+# reply-batch
 
-An Agent Skill: Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send.
+An Agent Skill: Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending.
 
-A batch is many individual conversations, not one message sent many times.
+Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
 
 ## Install: per AI, not one global process
 
@@ -11,9 +11,9 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
 
 ```bash
-npx skills add aruntito/batch-message-replies -a claude-code
-npx skills add aruntito/batch-message-replies -a codex
-npx skills add aruntito/batch-message-replies -a cursor
+npx skills add aruntito/reply-batch -a claude-code
+npx skills add aruntito/reply-batch -a codex
+npx skills add aruntito/reply-batch -a cursor
 ```
 
 Plain Markdown with YAML frontmatter, no dependencies.
@@ -26,4 +26,4 @@ This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the
 
 MIT. See [LICENSE](LICENSE).
 
-By [Arun Dharavath](https://github.com/aruntito), Founder & CEO of TITORA.
+Draft and send batches of inbox replies in the owner's own voice, with exact-draft approval before any send. Use when many message threads need replies or first messages at once, each read in full, varied per person, and verified in its own thread after sending. Covers: . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
